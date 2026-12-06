@@ -2,6 +2,11 @@
 
 Projeto educacional multidisciplinar de classificação de papel, plástico e metal e acionamento de lixeiras.
 
+## Idealização, desenvolvimento tecnológico e orientação
+**Profa. Me. Mônica de Souza Oliveira do Nascimento**
+
+Concepção da solução, arquitetura tecnológica, viabilização dos recursos materiais e orientação científica, técnica e pedagógica, conforme relato da idealizadora. Participação discente: atividades educacionais e desenvolvimento da landing page original, com demais contribuições a registrar individualmente.
+
 ## 🧠 Tutorial de Inteligência Artificial — Edge Impulse
 
 Aprenda a reproduzir o modelo de inteligência artificial
@@ -15,10 +20,7 @@ treinamento e a integração com a aplicação.
 
 ---
 
-## Idealização, desenvolvimento tecnológico e orientação
-**Profa. Me. Mônica de Souza Oliveira do Nascimento**
 
-Concepção da solução, arquitetura tecnológica, viabilização dos recursos materiais e orientação científica, técnica e pedagógica, conforme relato da idealizadora. Participação discente: atividades educacionais e desenvolvimento da landing page original, com demais contribuições a registrar individualmente.
 
 ## Experimente
 - [Aplicação online](https://ecoscanner-virtual.onrender.com/)
