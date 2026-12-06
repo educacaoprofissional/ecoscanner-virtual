@@ -19,7 +19,15 @@ treinamento e a integração com a aplicação.
 
 
 ---
+**## 🧠 Tutorial completo — Edge Impulse
 
+Aprenda passo a passo como replicar a inteligência
+artificial desenvolvida para o projeto EcoScanner.
+
+[![Tutorial Edge Impulse](https://img.shields.io/badge/ACESSAR-TUTORIAL_PASSO_A_PASSO-16a34a?style=for-the-badge&logo=edgeimpulse&logoColor=white)](./documentacao/TUTORIAL-EDGE-IMPULSE.md)
+
+**Idealização e desenvolvimento tecnológico:**  
+Profa. Me. Mônica de Souza Oliveira do Nascimento.**
 
 
 ## Experimente
