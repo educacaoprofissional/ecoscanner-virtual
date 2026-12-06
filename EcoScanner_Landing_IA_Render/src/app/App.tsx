@@ -314,7 +314,28 @@ export default function App() {
           </div>
         </section>
 
-        {/* Footer */}
+        {/* Créditos de contribuição */}
+        <section id="creditos" aria-labelledby="creditos-titulo" className="scroll-mt-16 px-6 py-16">
+          <div className="max-w-5xl mx-auto">
+            <GlassCard>
+              <div className="rounded-2xl bg-[#062e29] p-6 sm:p-10 text-white">
+                <p className="text-emerald-300 text-sm font-bold uppercase tracking-widest mb-3">Concepção, inovação e educação</p>
+                <h2 id="creditos-titulo" className="text-3xl sm:text-4xl font-black mb-8">Autoria e contribuições</h2>
+                <div className="border-l-4 border-emerald-300 pl-5 sm:pl-7">
+                  <p className="text-emerald-300 font-semibold mb-3">Idealização, desenvolvimento tecnológico e orientação</p>
+                  <h3 className="text-2xl sm:text-3xl font-bold leading-tight mb-4">Profa. Me. Mônica de Souza Oliveira do Nascimento</h3>
+                  <p className="text-white/90 text-lg leading-relaxed">Idealizadora do EcoScanner, responsável pela concepção da solução, arquitetura tecnológica, viabilização dos recursos materiais e orientação científica, técnica e pedagógica do projeto.</p>
+                </div>
+                <div className="mt-8 pt-7 border-t border-white/20">
+                  <h3 className="text-xl font-bold mb-3">Participação discente</h3>
+                  <p className="text-white/90 text-lg leading-relaxed">Projeto desenvolvido em contexto educacional com a participação dos estudantes do Curso Técnico em Desenvolvimento de Sistemas, valorizando a aprendizagem prática, a interdisciplinaridade e as contribuições da equipe, incluindo a criação da landing page original.</p>
+                </div>
+              </div>
+            </GlassCard>
+          </div>
+        </section>
+
+
         <footer className="py-16 px-6">
           <div className="max-w-7xl mx-auto">
             <GlassCard>
@@ -329,7 +350,7 @@ export default function App() {
                   </div>
                 </div>
                 <p className="text-white/60 text-sm">
-                  Projeto multidisciplinar desenvolvido por estudantes · 2026
+                  Projeto multidisciplinar · 2026 · Idealização e orientação: Profa. Me. Mônica Nascimento
                 </p>
               </div>
             </GlassCard>
