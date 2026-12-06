@@ -2,6 +2,22 @@
 
 Projeto educacional multidisciplinar de classificação de papel, plástico e metal e acionamento de lixeiras.
 
+## 🧠 Tutorial de Inteligência Artificial — Edge Impulse
+
+Aprenda a reproduzir o modelo de inteligência artificial
+do EcoScanner, desde a preparação do dataset até o
+treinamento e a integração com a aplicação.
+
+[![Acessar Tutorial](https://img.shields.io/badge/ACESSAR-TUTORIAL_COMPLETO-16a34a?style=for-the-badge&logo=gitbook&logoColor=white)](./documentacao/TUTORIAL-EDGE-IMPULSE.md)
+
+[![Edge Impulse](https://img.shields.io/badge/EDGE_IMPULSE-MODELO_ORIGINAL-6C36D8?style=for-the-badge&logo=edgeimpulse&logoColor=white)](https://studio.edgeimpulse.com/public/1157490/live)
+
+**Idealização, desenvolvimento tecnológico e orientação:**
+
+**Profa. Me. Mônica de Souza Oliveira do Nascimento**
+
+---
+
 ## Idealização, desenvolvimento tecnológico e orientação
 **Profa. Me. Mônica de Souza Oliveira do Nascimento**
 
