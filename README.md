@@ -12,9 +12,6 @@ treinamento e a integração com a aplicação.
 
 [![Edge Impulse](https://img.shields.io/badge/EDGE_IMPULSE-MODELO_ORIGINAL-6C36D8?style=for-the-badge&logo=edgeimpulse&logoColor=white)](https://studio.edgeimpulse.com/public/1157490/live)
 
-**Idealização, desenvolvimento tecnológico e orientação:**
-
-**Profa. Me. Mônica de Souza Oliveira do Nascimento**
 
 ---
 
