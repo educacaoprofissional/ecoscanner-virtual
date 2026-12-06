@@ -1,6 +1,6 @@
 # Tutorial de hardware
 
-## Montagem funcional relatada
+## Montagem funcional 
 | Componente | Quantidade | Função |
 |---|---:|---|
 | ESP32 DevKit V1 | 1 | Controle Wi-Fi e PWM |
