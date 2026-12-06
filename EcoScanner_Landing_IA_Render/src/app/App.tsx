@@ -1,8 +1,7 @@
 import { motion } from "motion/react";
-import { GlassButton } from "./components/GlassButton";
 import { GlassCard } from "./components/GlassCard";
 import { FeatureCard } from "./components/FeatureCard";
-import { Recycle, Lock, Leaf, Users, ChevronDown } from "lucide-react";
+import { Recycle, Lock, Leaf, Users, ChevronDown, ArrowUpRight, Camera, Cpu, ScanLine, ArrowRight } from "lucide-react";
 
 const FloatingOrb = ({
   className,
@@ -39,6 +38,7 @@ export default function App() {
         <div className="absolute inset-0 bg-gradient-to-tr from-blue-600/20 via-transparent to-green-400/20" />
         {/* vignette */}
         <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,_transparent_40%,_rgba(0,30,60,0.55)_100%)]" />
+        <div className="absolute inset-0" style={{ background: "linear-gradient(110deg, rgba(3,24,25,.88), rgba(5,45,42,.67) 55%, rgba(4,36,43,.52)), linear-gradient(0deg, rgba(3,24,25,.72), transparent 65%)" }} />
       </div>
 
       {/* ── Animated orbs ─────────────────────────────────── */}
@@ -50,8 +50,8 @@ export default function App() {
       </div>
 
       {/* ── Navbar ────────────────────────────────────────── */}
-      <nav className="fixed top-0 left-0 right-0 z-50">
-        <div className="mx-auto max-w-7xl px-6 py-4 flex items-center justify-between">
+      <nav className="fixed top-0 left-0 right-0 z-50 bg-[#062b2b]/85 backdrop-blur-xl border-b border-white/15">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 py-3 flex items-center justify-between gap-3">
           <motion.div
             initial={{ opacity: 0, x: -20 }}
             animate={{ opacity: 1, x: 0 }}
@@ -80,110 +80,51 @@ export default function App() {
               </button>
             ))}
           </motion.div>
+          <a href="./laboratorio/" className="inline-flex items-center gap-2 rounded-xl bg-emerald-300 px-3 sm:px-5 py-3 text-[#052e27] font-bold text-sm hover:bg-emerald-200 transition-colors focus-visible:outline-2 focus-visible:outline-white">Testar IA <ArrowUpRight className="w-4 h-4" aria-hidden="true" /></a>
         </div>
       </nav>
 
       {/* ── Content ───────────────────────────────────────── */}
       <div className="relative z-10">
 
-        {/* Hero */}
-        <section className="min-h-screen flex flex-col items-center justify-center px-6 pt-24 pb-20">
-          {/* badge */}
-          <motion.div
-            initial={{ opacity: 0, y: -20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6 }}
-            className="mb-8 flex items-center gap-2 bg-white/15 backdrop-blur-md border border-white/25 rounded-full px-5 py-2 shadow-lg"
-          >
-            <span className="w-2 h-2 rounded-full bg-emerald-400 shadow-[0_0_8px_2px_rgba(52,211,153,0.7)]" />
-            <span className="text-white/95 text-sm font-medium tracking-wide">
-              Tecnologia de descarte inteligente
-            </span>
-          </motion.div>
-
-          <motion.div
-            initial={{ opacity: 0, y: -40 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.9, delay: 0.1 }}
-            className="text-center mb-10 max-w-4xl"
-          >
-            <h1
-              className="text-5xl sm:text-7xl lg:text-8xl font-black text-white mb-6 leading-none tracking-tight"
-              style={{ textShadow: "0 2px 20px rgba(0,0,0,0.35), 0 0 60px rgba(52,211,153,0.25)" }}
-            >
-              Eco
-              <span style={{
-                background: "linear-gradient(135deg, #6ee7b7 0%, #38bdf8 50%, #a7f3d0 100%)",
-                WebkitBackgroundClip: "text",
-                WebkitTextFillColor: "transparent",
-              }}>
-                Scanner
-              </span>
-            </h1>
-            <p className="text-2xl text-white/95 mb-4 drop-shadow-lg font-light tracking-wide">
-              Lixeiras Inteligentes para um Futuro Sustentável
-            </p>
-            <p className="text-lg text-white/80 drop-shadow-md max-w-2xl mx-auto leading-relaxed">
-              Tecnologia de reconhecimento que auxilia a separação correta de resíduos
-            </p>
-          </motion.div>
-
-          {/* hero glass sphere */}
-          <motion.div
-            initial={{ opacity: 0, scale: 0.7 }}
-            animate={{ opacity: 1, scale: 1 }}
-            transition={{ duration: 1, delay: 0.3, type: "spring", bounce: 0.4 }}
-            className="mb-12"
-          >
-            <div className="relative w-56 h-56">
-              <div
-                className="absolute inset-0 rounded-full border-2 border-white/20 animate-spin"
-                style={{ animationDuration: "20s" }}
-              />
-              <div
-                className="absolute inset-3 rounded-full border border-white/15 animate-spin"
-                style={{ animationDuration: "14s", animationDirection: "reverse" }}
-              />
-              <div className="absolute inset-0 rounded-full bg-gradient-to-br from-emerald-400/30 to-sky-500/30 blur-2xl scale-110" />
-              <div className="absolute inset-6 rounded-full bg-gradient-to-br from-white/40 via-emerald-300/30 to-sky-400/30 backdrop-blur-xl border-2 border-white/50 shadow-2xl flex items-center justify-center overflow-hidden">
-                <div className="absolute top-0 left-0 w-full h-1/2 bg-gradient-to-b from-white/50 to-transparent rounded-t-full" />
-                <div className="absolute bottom-0 right-0 w-1/2 h-1/2 bg-gradient-to-tl from-sky-300/20 to-transparent" />
-                <Recycle className="w-16 h-16 text-white drop-shadow-2xl relative z-10" />
-              </div>
+        {/* Hero — nova apresentação, preservando a paisagem e a identidade dos alunos */}
+        <section className="relative min-h-screen flex items-center px-5 sm:px-8 pt-28 pb-16">
+          <div className="max-w-7xl mx-auto w-full">
+            <div className="grid lg:grid-cols-[1.15fr_0.85fr] gap-12 lg:gap-16 items-center">
+              <motion.div initial={{opacity:0,y:16}} animate={{opacity:1,y:0}} transition={{duration:.6}}>
+                <div className="inline-flex items-center gap-2 bg-[#073c35]/90 border border-emerald-300/40 rounded-full px-4 py-2 mb-7 text-emerald-100 text-sm font-semibold tracking-wide">
+                  <span className="w-2 h-2 rounded-full bg-emerald-300 shadow-[0_0_12px_#6ee7b7]"/> Projeto multidisciplinar • IA + IoT
+                </div>
+                <h1 className="font-black leading-none tracking-tight mb-6" style={{fontSize:"clamp(2.7rem, 8vw, 6.8rem)",color:"#ffffff",textShadow:"0 4px 28px rgba(0,0,0,.65)"}}>Eco<span style={{color:"#86efac"}}>Scanner</span></h1>
+                <h2 className="text-3xl sm:text-4xl font-bold text-white leading-tight mb-4">Lixeiras inteligentes para um <span className="text-emerald-200">futuro sustentável.</span></h2>
+                <p className="text-lg sm:text-xl leading-relaxed text-white/90 max-w-xl mb-8">Uma imagem, uma decisão inteligente. Conheça como a visão computacional identifica resíduos e direciona a abertura da lixeira correspondente.</p>
+                <div className="flex flex-wrap gap-3 items-center">
+                  <a href="./laboratorio/" className="inline-flex items-center justify-center gap-3 bg-emerald-300 hover:bg-emerald-200 text-[#052e27] font-black px-6 py-4 rounded-2xl shadow-[0_8px_32px_rgba(52,211,153,.25)] transition-colors focus-visible:outline-2 focus-visible:outline-white text-base sm:text-lg"><ScanLine className="w-6 h-6"/> Experimente a IA <ArrowRight className="w-5 h-5"/></a>
+                  <button onClick={()=>scrollToSection("sobre")} className="rounded-2xl border border-white/40 bg-white/10 hover:bg-white/20 px-6 py-4 text-white font-semibold backdrop-blur-md transition-colors">Conheça o projeto</button>
+                </div>
+                <p className="mt-4 text-sm text-emerald-100/90">Use a câmera ou uma foto e veja as tampas virtuais se abrirem.</p>
+              </motion.div>
+              <motion.div initial={{opacity:0,y:16}} animate={{opacity:1,y:0}} transition={{duration:.7,delay:.15}} className="rounded-[2rem] border border-white/25 bg-[#082f2e]/85 backdrop-blur-xl shadow-2xl p-5 sm:p-8">
+                <div className="flex justify-between items-center gap-3 mb-6"><span className="text-xs text-emerald-200 tracking-widest font-semibold uppercase">Do resíduo à ação</span><span className="text-xs text-white/80 border border-white/20 rounded-full px-3 py-1">Protótipo virtual</span></div>
+                <div className="relative w-28 h-28 mx-auto mb-5 rounded-full border border-emerald-300/50 bg-gradient-to-br from-emerald-300/25 to-sky-400/15 flex items-center justify-center shadow-[0_0_40px_rgba(52,211,153,.18)]"><Recycle className="w-14 h-14 text-emerald-200" aria-hidden="true"/></div>
+                <div className="grid grid-cols-3 gap-2 text-center mb-6">
+                  {[{name:"Papel",color:"#60a5fa"},{name:"Plástico",color:"#f87171"},{name:"Metal",color:"#facc15"}].map(b=><div key={b.name} className="rounded-xl bg-black/20 border border-white/15 p-3"><svg viewBox="0 0 80 76" className="w-full max-w-20 mx-auto" aria-hidden="true"><path d="M13 24 H67 L61 68 H19 Z" fill={b.color}/><rect x="8" y="17" width="64" height="9" rx="4" fill={b.color}/><path d="M29 12 H51" stroke={b.color} strokeWidth="5" strokeLinecap="round"/><text x="40" y="52" textAnchor="middle" fill="#102b2a" fontSize="22">♻</text></svg><span className="text-sm font-bold text-white">{b.name}</span></div>)}
+                </div>
+                <div className="border-t border-white/15 pt-5 grid grid-cols-3 gap-2 text-center text-xs sm:text-sm text-white/90">
+                  <div><Camera className="w-6 h-6 mx-auto mb-2 text-emerald-200"/>Captura</div><div><Cpu className="w-6 h-6 mx-auto mb-2 text-emerald-200"/>Classificação IA</div><div><Recycle className="w-6 h-6 mx-auto mb-2 text-emerald-200"/>Automação</div>
+                </div>
+                <p className="text-xs text-white/70 text-center mt-5">Ilustração do fluxo. Experimente o modelo real no laboratório.</p>
+              </motion.div>
             </div>
-          </motion.div>
-
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.8, delay: 0.6 }}
-            className="flex gap-4 flex-wrap justify-center"
-          >
-            <GlassButton onClick={() => scrollToSection("sobre")}>Conheça o Projeto</GlassButton>
-            <GlassButton onClick={() => scrollToSection("funcionalidades")}>Funcionalidades</GlassButton>
-            <GlassButton className="bg-emerald-600/80" onClick={() => { window.location.href = "./laboratorio/"; }}>Experimente a IA — Abra as lixeiras</GlassButton>
-          </motion.div>
-
-          {/* scroll cue */}
-          <motion.div
-            initial={{ opacity: 0 }}
-            animate={{ opacity: 1 }}
-            transition={{ delay: 1.4 }}
-            className="absolute bottom-8 left-1/2 -translate-x-1/2 cursor-pointer"
-            onClick={() => scrollToSection("sobre")}
-          >
-            <motion.div
-              animate={{ y: [0, 8, 0] }}
-              transition={{ duration: 2, repeat: Infinity, ease: "easeInOut" }}
-              className="text-white/50"
-            >
-              <ChevronDown className="w-7 h-7" />
-            </motion.div>
-          </motion.div>
+            <div className="mt-12 grid grid-cols-1 sm:grid-cols-3 gap-3">
+              {[{v:"03",l:"Categorias de resíduos"},{v:"Edge Impulse",l:"Modelo de visão computacional"},{v:"ESP32",l:"Proposta de automação física"}].map(x=><div key={x.v} className="rounded-2xl bg-[#062b2b]/75 border border-white/20 px-5 py-4"><p className="text-xl font-black text-emerald-200">{x.v}</p><p className="text-sm text-white/85 mt-1">{x.l}</p></div>)}
+            </div>
+            <button onClick={()=>scrollToSection("sobre")} className="mx-auto mt-8 flex items-center gap-2 text-white/90 hover:text-emerald-200 text-sm">Explore o projeto <ChevronDown className="w-5 h-5"/></button>
+          </div>
         </section>
 
         {/* About */}
-        <section id="sobre" className="min-h-screen flex items-center justify-center px-6 py-24">
+        <section id="sobre" className="scroll-mt-16 flex items-center justify-center px-6 py-20">
           <div className="max-w-6xl mx-auto w-full">
             <motion.div
               initial={{ opacity: 0, y: 20 }}
@@ -194,7 +135,7 @@ export default function App() {
               <p className="text-emerald-300 font-semibold uppercase tracking-widest text-sm mb-3 drop-shadow">
                 Sobre o Projeto
               </p>
-              <h2 className="text-5xl font-black text-white drop-shadow-2xl leading-tight">
+              <h2 className="text-3xl sm:text-5xl font-black text-white drop-shadow-2xl leading-tight">
                 Uma nova era no descarte{" "}
                 <br className="hidden md:block" />
                 <span className="text-sky-300">de resíduos</span>
@@ -262,7 +203,7 @@ export default function App() {
         </section>
 
         {/* Features */}
-        <section id="funcionalidades" className="min-h-screen flex items-center justify-center px-6 py-24">
+        <section id="funcionalidades" className="scroll-mt-16 flex items-center justify-center px-6 py-20">
           <div className="max-w-7xl mx-auto w-full">
             <motion.div
               initial={{ opacity: 0, y: 20 }}
@@ -273,7 +214,7 @@ export default function App() {
               <p className="text-emerald-300 font-semibold uppercase tracking-widest text-sm mb-3 drop-shadow">
                 Funcionalidades
               </p>
-              <h2 className="text-5xl font-black text-white drop-shadow-2xl leading-tight">
+              <h2 className="text-3xl sm:text-5xl font-black text-white drop-shadow-2xl leading-tight">
                 Tudo que o EcoScanner{" "}
                 <br className="hidden md:block" />
                 <span className="text-sky-300">oferece</span>
@@ -310,7 +251,7 @@ export default function App() {
         </section>
 
         {/* How it Works */}
-        <section id="como-funciona" className="min-h-screen flex items-center justify-center px-6 py-24">
+        <section id="como-funciona" className="scroll-mt-16 flex items-center justify-center px-6 py-20">
           <div className="max-w-5xl mx-auto w-full">
             <motion.div
               initial={{ opacity: 0, y: 20 }}
@@ -321,7 +262,7 @@ export default function App() {
               <p className="text-emerald-300 font-semibold uppercase tracking-widest text-sm mb-3 drop-shadow">
                 Passo a passo
               </p>
-              <h2 className="text-5xl font-black text-white drop-shadow-2xl leading-tight">
+              <h2 className="text-3xl sm:text-5xl font-black text-white drop-shadow-2xl leading-tight">
                 Como <span className="text-sky-300">Funciona</span>
               </h2>
             </motion.div>
@@ -368,7 +309,7 @@ export default function App() {
               transition={{ delay: 0.8 }}
               className="mt-14 text-center"
             >
-              <GlassButton onClick={() => { window.location.href = "./laboratorio/"; }}>Testar o EcoScanner Virtual</GlassButton>
+              <a href="./laboratorio/" className="inline-flex items-center gap-3 rounded-2xl px-7 py-4 bg-emerald-300 hover:bg-emerald-200 text-[#052e27] font-bold transition-colors">Testar o EcoScanner Virtual <ArrowRight className="w-5 h-5"/></a>
             </motion.div>
           </div>
         </section>
@@ -388,7 +329,7 @@ export default function App() {
                   </div>
                 </div>
                 <p className="text-white/60 text-sm">
-                  © 2026 EcoScanner. Tecnologia para um planeta melhor.
+                  Projeto multidisciplinar desenvolvido por estudantes · 2026
                 </p>
               </div>
             </GlassCard>
