@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "author": "Profa. Me. Mônica de Souza Oliveira do Nascimento",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "wokwi-esp32-devkit-v1",
+      "id": "esp",
+      "top": 0,
+      "left": 0,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-servo",
+      "id": "s1",
+      "top": -70,
+      "left": 220,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-servo",
+      "id": "s2",
+      "top": 45,
+      "left": 220,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-servo",
+      "id": "s3",
+      "top": 160,
+      "left": 220,
+      "attrs": {}
+    }
+  ],
+  "connections": [
+    [
+      "esp:D21",
+      "s1:PWM",
+      "orange",
+      []
+    ],
+    [
+      "esp:VIN",
+      "s1:V+",
+      "red",
+      []
+    ],
+    [
+      "esp:GND.1",
+      "s1:GND",
+      "black",
+      []
+    ],
+    [
+      "esp:D22",
+      "s2:PWM",
+      "orange",
+      []
+    ],
+    [
+      "esp:VIN",
+      "s2:V+",
+      "red",
+      []
+    ],
+    [
+      "esp:GND.1",
+      "s2:GND",
+      "black",
+      []
+    ],
+    [
+      "esp:D23",
+      "s3:PWM",
+      "orange",
+      []
+    ],
+    [
+      "esp:VIN",
+      "s3:V+",
+      "red",
+      []
+    ],
+    [
+      "esp:GND.1",
+      "s3:GND",
+      "black",
+      []
+    ]
+  ]
+}
