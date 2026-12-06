@@ -13,18 +13,12 @@ Aprenda a reproduzir o modelo de inteligência artificial
 do EcoScanner, desde a preparação do dataset até o
 treinamento e a integração com a aplicação.
 
-[![Acessar Tutorial](https://img.shields.io/badge/ACESSAR-TUTORIAL_COMPLETO-16a34a?style=for-the-badge&logo=gitbook&logoColor=white)](./documentacao/TUTORIAL-EDGE-IMPULSE.md)
+[![Acessar Tutorial](https://img.shields.io/badge/ACESSAR-TUTORIAL_COMPLETO-16a34a?style=for-the-badge&logo=gitbook&logoColor=white)](./TUTORIAL-EDGE-IMPULSE.md)
 
 [![Edge Impulse](https://img.shields.io/badge/EDGE_IMPULSE-MODELO_ORIGINAL-6C36D8?style=for-the-badge&logo=edgeimpulse&logoColor=white)](https://studio.edgeimpulse.com/public/1157490/live)
 
 
 ---
-**## 🧠 Tutorial completo — Edge Impulse
-
-Aprenda passo a passo como replicar a inteligência
-artificial desenvolvida para o projeto EcoScanner.
-
-[![Tutorial Edge Impulse](https://img.shields.io/badge/ACESSAR-TUTORIAL_PASSO_A_PASSO-16a34a?style=for-the-badge&logo=edgeimpulse&logoColor=white)](./documentacao/TUTORIAL-EDGE-IMPULSE.md)
 
 **Idealização e desenvolvimento tecnológico:**  
 Profa. Me. Mônica de Souza Oliveira do Nascimento.**
